@@ -1,6 +1,6 @@
 import { LocalizedLink, LocalizedTag } from "@/components/localized-controls";
 import { T } from "@/components/ui-text";
-import Image from "next/image";
+// import Image from "next/image"; /* 页脚 Powered by 标识暂隐藏，恢复时连同下方 JSX 一起取消注释 */
 import Link from "next/link";
 import type { ReactNode } from "react";
 import { BrandMark } from "@/components/brand-mark";
@@ -92,6 +92,7 @@ export async function SiteFooter() {
         <div className="footer__col">
           <div className="footer__brand-row">
             <BrandMark />
+            {/* 暂隐藏：Powered by Xiaomi MiMO 标识及前置分隔线
             <span className="footer__brand-sep" aria-hidden="true"></span>
             <span className="footer__powered">
               <span className="meta">Powered by</span>
@@ -104,6 +105,7 @@ export async function SiteFooter() {
                 unoptimized
               />
             </span>
+            */}
           </div>
           <p className="meta" style={{ marginTop: "12px", maxWidth: "30em" }}>
             {copy.footer.privacy}{" "}
@@ -129,8 +131,10 @@ export async function SiteFooter() {
       </div>
       <div className="container footer__bottom">
         <span>© 2026 首客 HiFirst</span>
+        {/* 暂隐藏：赛事标识及前置分隔符
         <span className="footer__divider" aria-hidden="true"></span>
         <span>© JUNCTION·涌现</span>
+        */}
       </div>
     </footer>
   );
